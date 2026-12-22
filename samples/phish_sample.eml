@@ -1,0 +1,61 @@
+From: "Microsoft 365 Security Team" <security@micros0ft-verify.example>
+To: jdoe@recipient-company.example
+Reply-To: "Account Support" <support@account-helpdesk.example>
+Return-Path: <bounce-8841@bulk-sender.example>
+Subject: ACTION REQUIRED: Your Microsoft 365 password expires TODAY
+Date: Mon, 15 Dec 2026 08:14:22 +0000
+Message-ID: <a91f77c2@bulk-sender.example>
+MIME-Version: 1.0
+Authentication-Results: mx.recipient-company.example;
+ spf=fail (sender IP is 203.0.113.77) smtp.mailfrom=bulk-sender.example;
+ dkim=fail (signature did not verify) header.d=micros0ft-verify.example;
+ dmarc=fail (p=REJECT dis=FAIL) header.from=micros0ft-verify.example
+Received: from mail.bulk-sender.example (unknown [203.0.113.77])
+ by mx.recipient-company.example (Postfix) with ESMTP id 4XYZ12
+ for <jdoe@recipient-company.example>; Mon, 15 Dec 2026 08:14:23 +0000 (UTC)
+Received: from vps-host77.unknown-hosting.example ([198.51.100.23])
+ by mail.bulk-sender.example with ESMTP; Mon, 15 Dec 2026 08:14:22 +0000
+Content-Type: multipart/mixed; boundary="BOUNDARY_PHISH_001"
+
+--BOUNDARY_PHISH_001
+Content-Type: multipart/alternative; boundary="BOUNDARY_PHISH_002"
+
+--BOUNDARY_PHISH_002
+Content-Type: text/plain; charset="utf-8"
+
+Dear User,
+
+Our records show that your Microsoft 365 password will expire today.
+If you do not verify your account within 2 hours, access to Outlook,
+Teams and OneDrive will be suspended.
+
+Verify now: http://micros0ft-verify.example/verify?account=jdoe
+
+An invoice for your recent renewal is also attached for your records.
+
+Microsoft 365 Security Team
+
+--BOUNDARY_PHISH_002
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear User,</p>
+<p>Our records show that your <b>Microsoft 365 password will expire today</b>.
+If you do not verify your account within 2 hours, access to Outlook,
+Teams and OneDrive will be suspended.</p>
+<p><a href="http://micros0ft-verify.example/verify?account=jdoe">https://login.microsoftonline.com</a></p>
+<p>An invoice for your recent renewal is also attached for your records.</p>
+<p>Microsoft 365 Security Team</p>
+</body></html>
+
+--BOUNDARY_PHISH_002--
+
+--BOUNDARY_PHISH_001
+Content-Type: application/octet-stream; name="Invoice_Q4_2026.pdf.exe"
+Content-Disposition: attachment; filename="Invoice_Q4_2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VEhJUyBJUyBBLVNZTlRIRVRJQyBTQU1QTEUgQVRUQUNITUVOVCBGT1IgUE9SVEZPTElPIEF
+OQUxZU0lTLiBJdCBjb250YWluczBub3QgYSByZWFsIGV4ZWN1dGFibGUuCg==
+
+--BOUNDARY_PHISH_001--
